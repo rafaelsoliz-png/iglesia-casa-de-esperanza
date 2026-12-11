@@ -33,3 +33,5 @@ El botón **Restaurar datos** vuelve a la lista original.
 ## Despliegue
 
 En Vercel (preset Vite). `vercel.json` hace que las rutas funcionen al recargar.
+
+**Aplicación publicada:** https://iglesia-casa-de-esperanza.vercel.app

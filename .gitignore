@@ -12,3 +12,6 @@ ProyectoFinal.pdf
 
 # Carpeta de entregables
 entrega/
+
+.vercel
+.env*
