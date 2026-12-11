@@ -1,0 +1,14 @@
+node_modules
+dist
+*.log
+*.local
+.env*
+.vercel
+.DS_Store
+
+# Entregables y enunciado: no van al repositorio
+*.zip
+ProyectoFinal.pdf
+
+# Carpeta de entregables
+entrega/
