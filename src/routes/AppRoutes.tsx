@@ -4,11 +4,12 @@ import ErrorBoundary from '../components/ErrorBoundary'
 import Layout from '../components/Layout'
 import Spinner from '../components/Spinner'
 import Home from '../pages/Home'
+import Login from '../pages/Login'
 import { PATHS } from './paths'
 import ProtectedRoute from './ProtectedRoute'
 
-// Carga diferida: la landing descarga menos JavaScript.
-const Login = lazy(() => import('../pages/Login'))
+// Carga diferida de los paneles privados. Inicio y Login van en el paquete principal
+// para que se pinten sin esperar otra descarga (mejor LCP).
 const AdminMiembros = lazy(() => import('../pages/AdminMiembros'))
 const AdminUsuarios = lazy(() => import('../pages/AdminUsuarios'))
 const Miembros = lazy(() => import('../pages/Miembros'))

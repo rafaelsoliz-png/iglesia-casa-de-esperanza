@@ -1,0 +1,26 @@
+# Iglesia Casa de Esperanza
+
+> Sitio web de la Iglesia Casa de Esperanza, una comunidad cristiana en La Paz, Bolivia. Incluye información pública (misión, ministerios, horarios y contacto) y un sistema de gestión de miembros con acceso por inicio de sesión.
+
+## Información pública
+
+- [Inicio](https://iglesia-casa-de-esperanza.vercel.app/): misión, visión, valores, ministerios (Alabanza, Jóvenes, Niños), horarios de reunión y contacto.
+- [Iniciar sesión](https://iglesia-casa-de-esperanza.vercel.app/login): acceso al sistema de gestión de miembros.
+
+## Horarios de reunión
+
+- Domingo 09:00 y 18:00: culto general y escuela dominical
+- Miércoles 19:30: reunión de oración
+- Viernes 19:00: estudio bíblico y ensayo de alabanza
+- Sábado 17:00: reunión de jóvenes
+
+## Contacto
+
+- Dirección: Av. Principal 123, La Paz, Bolivia
+- Correo: contacto@casadeesperanza.org
+- Teléfono: +591 71234567
+
+## Áreas privadas
+
+- /admin/miembros y /admin/usuarios: panel de administración (requiere rol administrador).
+- /miembros: directorio de miembros (requiere iniciar sesión).

@@ -1,0 +1,18 @@
+{
+  "specVersion": "0.91",
+  "entries": [
+    {
+      "identifier": "urn:air:iglesia-casa-de-esperanza.vercel.app:site:llms",
+      "displayName": "Iglesia Casa de Esperanza",
+      "description": "Resumen en Markdown del sitio: misión, ministerios, horarios de culto y contacto de la iglesia en La Paz, Bolivia.",
+      "type": "application/vnd.llms-txt",
+      "url": "https://iglesia-casa-de-esperanza.vercel.app/llms.txt",
+      "representativeQueries": [
+        "a qué hora es el culto de la Iglesia Casa de Esperanza",
+        "qué ministerios tiene la Iglesia Casa de Esperanza",
+        "cómo contactar a la Iglesia Casa de Esperanza en La Paz"
+      ],
+      "tags": ["iglesia", "La Paz", "Bolivia"]
+    }
+  ]
+}

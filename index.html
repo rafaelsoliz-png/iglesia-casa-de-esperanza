@@ -15,7 +15,8 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   </head>
   <body>
-    <div id="root"></div>
+    <!-- Cabecera estática: se pinta antes de que cargue el JavaScript y React la reemplaza al montar. -->
+    <div id="root"><header class="header"><a href="/" class="marca"><img src="/src/assets/logo.svg" alt="Logo de la iglesia" width="36" height="36" /><span>Iglesia Casa de Esperanza</span></a></header></div>
     <noscript>Necesitas activar JavaScript para usar este sitio.</noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
