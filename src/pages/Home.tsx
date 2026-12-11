@@ -31,7 +31,8 @@ export default function Home() {
   const { hash } = useLocation()
 
   useEffect(() => {
-    if (hash) document.querySelector(hash)?.scrollIntoView()
+    // getElementById no falla con hashes inválidos como "#1" (querySelector lanzaría un error).
+    if (hash) document.getElementById(decodeURIComponent(hash.slice(1)))?.scrollIntoView()
   }, [hash])
 
   return (

@@ -1,5 +1,6 @@
 import { lazy, Suspense } from 'react'
 import { Route, Routes } from 'react-router-dom'
+import ErrorBoundary from '../components/ErrorBoundary'
 import Layout from '../components/Layout'
 import Spinner from '../components/Spinner'
 import Home from '../pages/Home'
@@ -15,21 +16,23 @@ const NotFound = lazy(() => import('../pages/NotFound'))
 
 export default function AppRoutes() {
   return (
-    <Suspense fallback={<Spinner />}>
-      <Routes>
-        <Route element={<Layout />}>
-          <Route path={PATHS.inicio} element={<Home />} />
-          <Route path={PATHS.login} element={<Login />} />
-          <Route element={<ProtectedRoute rol="admin" />}>
-            <Route path={PATHS.adminMiembros} element={<AdminMiembros />} />
-            <Route path={PATHS.adminUsuarios} element={<AdminUsuarios />} />
+    <ErrorBoundary>
+      <Suspense fallback={<Spinner />}>
+        <Routes>
+          <Route element={<Layout />}>
+            <Route path={PATHS.inicio} element={<Home />} />
+            <Route path={PATHS.login} element={<Login />} />
+            <Route element={<ProtectedRoute rol="admin" />}>
+              <Route path={PATHS.adminMiembros} element={<AdminMiembros />} />
+              <Route path={PATHS.adminUsuarios} element={<AdminUsuarios />} />
+            </Route>
+            <Route element={<ProtectedRoute rol="invitado" />}>
+              <Route path={PATHS.miembros} element={<Miembros />} />
+            </Route>
+            <Route path="*" element={<NotFound />} />
           </Route>
-          <Route element={<ProtectedRoute rol="invitado" />}>
-            <Route path={PATHS.miembros} element={<Miembros />} />
-          </Route>
-          <Route path="*" element={<NotFound />} />
-        </Route>
-      </Routes>
-    </Suspense>
+        </Routes>
+      </Suspense>
+    </ErrorBoundary>
   )
 }
